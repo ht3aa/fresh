@@ -2,9 +2,9 @@
 
 namespace Ht3aa\Fresh;
 
+use Ht3aa\Fresh\Commands\FreshCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use Ht3aa\Fresh\Commands\FreshCommand;
 
 class FreshServiceProvider extends PackageServiceProvider
 {

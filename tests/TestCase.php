@@ -2,9 +2,9 @@
 
 namespace Ht3aa\Fresh\Tests;
 
+use Ht3aa\Fresh\FreshServiceProvider;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Orchestra\Testbench\TestCase as Orchestra;
-use Ht3aa\Fresh\FreshServiceProvider;
 
 class TestCase extends Orchestra
 {
