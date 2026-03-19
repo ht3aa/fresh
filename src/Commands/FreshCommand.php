@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Ht3aa\Fresh\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class FreshCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'fresh';
 
     public $description = 'My command';
 
